@@ -17,7 +17,7 @@
 //promise
 const getresult = ()=>{
     return new Promise((resolve,reject)=>{
-     const isEmailsent = false
+     const isEmailsent = true
     setTimeout(()=>{
      if(isEmailsent)
      {
